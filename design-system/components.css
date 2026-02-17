@@ -1,0 +1,167 @@
+/**
+ * KodNest Premium Build System — Components
+ * Same hover effect and border radius everywhere. No drop shadows.
+ */
+
+/* ─── Buttons ───────────────────────────────────────────────────────────── */
+.kn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--kn-space-1);
+  padding: var(--kn-space-1) var(--kn-space-2);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body);
+  font-weight: 500;
+  line-height: 1;
+  border-radius: var(--kn-radius);
+  border: var(--kn-border-width) solid transparent;
+  cursor: pointer;
+  transition: background-color var(--kn-transition), border-color var(--kn-transition), color var(--kn-transition);
+}
+
+.kn-btn--primary {
+  background: var(--kn-accent);
+  color: white;
+}
+
+.kn-btn--primary:hover {
+  background: #6D0000;
+}
+
+.kn-btn--secondary {
+  background: transparent;
+  color: var(--kn-text);
+  border-color: var(--kn-border);
+}
+
+.kn-btn--secondary:hover {
+  border-color: var(--kn-accent);
+  color: var(--kn-accent);
+}
+
+/* ─── Inputs ────────────────────────────────────────────────────────────── */
+.kn-input {
+  width: 100%;
+  padding: var(--kn-space-1) var(--kn-space-2);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body);
+  color: var(--kn-text);
+  background: var(--kn-background);
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  transition: border-color var(--kn-transition), box-shadow var(--kn-transition);
+}
+
+.kn-input:focus {
+  outline: none;
+  border-color: var(--kn-accent);
+}
+
+.kn-input::placeholder {
+  color: var(--kn-text-muted);
+}
+
+.kn-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* ─── Cards ─────────────────────────────────────────────────────────────── */
+.kn-card {
+  padding: var(--kn-space-3);
+  border: var(--kn-border-width) solid var(--kn-border-subtle);
+  border-radius: var(--kn-radius);
+  background: var(--kn-background);
+}
+
+.kn-card__title {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-sm);
+  font-weight: 600;
+  margin: 0 0 var(--kn-space-2) 0;
+}
+
+/* ─── Secondary Panel Components ────────────────────────────────────────── */
+.kn-prompt-box {
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-caption);
+  padding: var(--kn-space-2);
+  background: var(--kn-background);
+  border: var(--kn-border-width) solid var(--kn-border-subtle);
+  border-radius: var(--kn-radius);
+  color: var(--kn-text);
+  line-height: var(--kn-line-height-body);
+  margin-bottom: var(--kn-space-2);
+}
+
+.kn-prompt-box--copyable {
+  cursor: pointer;
+  transition: border-color var(--kn-transition);
+}
+
+.kn-prompt-box--copyable:hover {
+  border-color: var(--kn-border);
+}
+
+.kn-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--kn-space-1);
+  margin-top: var(--kn-space-2);
+}
+
+.kn-panel-actions .kn-btn {
+  flex: 0 0 auto;
+}
+
+/* ─── Step Explanation ──────────────────────────────────────────────────── */
+.kn-step-explanation {
+  font-size: var(--kn-body);
+  color: var(--kn-text-muted);
+  line-height: var(--kn-line-height-body);
+  margin-bottom: var(--kn-space-3);
+}
+
+/* ─── Error State ───────────────────────────────────────────────────────── */
+.kn-error {
+  padding: var(--kn-space-2);
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  background: var(--kn-background);
+}
+
+.kn-error__title {
+  font-family: var(--kn-font-sans);
+  font-weight: 600;
+  color: var(--kn-text);
+  margin: 0 0 var(--kn-space-1) 0;
+}
+
+.kn-error__message {
+  font-size: var(--kn-body);
+  color: var(--kn-text-muted);
+  margin: 0 0 var(--kn-space-1) 0;
+}
+
+.kn-error__fix {
+  font-size: var(--kn-caption);
+  color: var(--kn-text-muted);
+  margin: 0;
+}
+
+/* ─── Empty State ───────────────────────────────────────────────────────── */
+.kn-empty-state {
+  padding: var(--kn-space-4);
+  text-align: center;
+}
+
+.kn-empty-state__message {
+  font-size: var(--kn-body);
+  color: var(--kn-text-muted);
+  margin: 0 0 var(--kn-space-2) 0;
+}
+
+.kn-empty-state__action {
+  margin-top: var(--kn-space-2);
+}

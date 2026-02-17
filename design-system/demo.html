@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System — Demo</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="kn-layout">
+    <!-- Top Bar -->
+    <header class="kn-top-bar">
+      <span class="kn-top-bar__project">Placement Readiness Platform</span>
+      <span class="kn-top-bar__progress">Step 2 / 5</span>
+      <span class="kn-top-bar__status kn-top-bar__status--in-progress">In Progress</span>
+    </header>
+
+    <!-- Context Header -->
+    <section class="kn-context-header">
+      <h1 class="kn-context-header__headline">Build the Core Flow</h1>
+      <p class="kn-context-header__subtext">Define the main user journey and wire up the primary components.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="kn-main">
+      <!-- Primary Workspace -->
+      <div class="kn-primary-workspace">
+        <div class="kn-card">
+          <h3 class="kn-card__title">Primary Workspace</h3>
+          <p class="kn-body-text">This is where the main product interaction happens. Clean cards, predictable components, balanced padding. No crowding.</p>
+        </div>
+        <div class="kn-card" style="margin-top: var(--kn-space-3);">
+          <h3 class="kn-card__title">Example Input</h3>
+          <input type="text" class="kn-input" placeholder="Enter your response…">
+        </div>
+      </div>
+
+      <!-- Secondary Panel -->
+      <aside class="kn-secondary-panel">
+        <p class="kn-step-explanation">Review the prompt below and use it to guide your build. Copy when ready.</p>
+        <div class="kn-prompt-box kn-prompt-box--copyable">
+          Build a registration form with email and password fields. Include validation and a submit button.
+        </div>
+        <div class="kn-panel-actions">
+          <button class="kn-btn kn-btn--primary">Copy</button>
+          <button class="kn-btn kn-btn--secondary">Build in Lovable</button>
+          <button class="kn-btn kn-btn--secondary">It Worked</button>
+          <button class="kn-btn kn-btn--secondary">Error</button>
+          <button class="kn-btn kn-btn--secondary">Add Screenshot</button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Proof Footer -->
+    <footer class="kn-proof-footer">
+      <div class="kn-proof-footer__item">
+        <span class="kn-proof-footer__checkbox"></span>
+        UI Built
+      </div>
+      <div class="kn-proof-footer__item">
+        <span class="kn-proof-footer__checkbox"></span>
+        Logic Working
+      </div>
+      <div class="kn-proof-footer__item">
+        <span class="kn-proof-footer__checkbox"></span>
+        Test Passed
+      </div>
+      <div class="kn-proof-footer__item">
+        <span class="kn-proof-footer__checkbox"></span>
+        Deployed
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+/**
+ * KodNest Premium Build System — Base Styles
+ * Reset, typography, and global layout foundation
+ */
+
+/* Import fonts — Lora (serif), Inter (sans) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-lg);
+  line-height: var(--kn-line-height-body);
+  color: var(--kn-text);
+  background-color: var(--kn-background);
+  min-height: 100vh;
+}
+
+/* Headings — Serif, confident, generous spacing */
+h1, h2, h3, h4, .kn-heading-xl, .kn-heading-lg, .kn-heading-md, .kn-heading-sm {
+  font-family: var(--kn-font-serif);
+  font-weight: 600;
+  letter-spacing: var(--kn-letter-spacing-heading);
+  margin: 0 0 var(--kn-space-2) 0;
+  line-height: var(--kn-line-height-tight);
+}
+
+.kn-heading-xl, h1 { font-size: var(--kn-heading-xl); }
+.kn-heading-lg, h2 { font-size: var(--kn-heading-lg); }
+.kn-heading-md, h3 { font-size: var(--kn-heading-md); }
+.kn-heading-sm, h4 { font-size: var(--kn-heading-sm); }
+
+/* Body text — max width for readability */
+.kn-body-text {
+  max-width: var(--kn-text-max-width);
+  line-height: var(--kn-line-height-loose);
+}
+
+.kn-body-text p {
+  margin: 0 0 var(--kn-space-2) 0;
+}
+
+.kn-body-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Subtext / caption */
+.kn-subtext {
+  font-size: var(--kn-caption);
+  color: var(--kn-text-muted);
+  line-height: var(--kn-line-height-body);
+}
